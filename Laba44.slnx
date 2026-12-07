@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Laba44/Laba44.csproj" />
+  <Project Path="Model/Model.csproj" />
+  <Project Path="Presenter/Presenter.csproj" />
+  <Project Path="Shared/Shared.csproj" Id="6b6ec60c-3ad5-4eb7-82dc-d7889ce3b4ea" />
+</Solution>

@@ -1,0 +1,15 @@
+C:\Users\kotov\source\repos\Laba44\Presenter\bin\Debug\net10.0\Presenter.deps.json
+C:\Users\kotov\source\repos\Laba44\Presenter\bin\Debug\net10.0\Presenter.dll
+C:\Users\kotov\source\repos\Laba44\Presenter\bin\Debug\net10.0\Presenter.pdb
+C:\Users\kotov\source\repos\Laba44\Presenter\bin\Debug\net10.0\Model.dll
+C:\Users\kotov\source\repos\Laba44\Presenter\bin\Debug\net10.0\Model.pdb
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.csproj.AssemblyReference.cache
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.AssemblyInfoInputs.cache
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.AssemblyInfo.cs
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.csproj.CoreCompileInputs.cache
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.csproj.Up2Date
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.dll
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\refint\Presenter.dll
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\Presenter.pdb
+C:\Users\kotov\source\repos\Laba44\Presenter\obj\Debug\net10.0\ref\Presenter.dll
